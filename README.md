@@ -1,6 +1,6 @@
 # Discrete improper signaling for SISO superposition coding
 
-Á. Pendás-Recondo, J. A. López-Fernández and R. González Ayestarán, “Study of SISO Superposition Coding Performance From Improper Discrete Signaling Perspective,” *IEEE Wireless Communications Letters*, vol. 13, no. 3, pp. 884–888, March 2024. DOI [10.1109/LWC.2023.3349170](https://doi.org/10.1109/LWC.2023.3349170).
+> Á. Pendás-Recondo, J. A. López-Fernández and R. González Ayestarán, “Study of SISO Superposition Coding Performance From Improper Discrete Signaling Perspective,” *IEEE Wireless Communications Letters*, vol. 13, no. 3, pp. 884–888, March 2024. DOI [10.1109/LWC.2023.3349170](https://doi.org/10.1109/LWC.2023.3349170).
 
 This MATLAB implementation reproduces Figures 1–4, Tables I–II and the 64-symbol example in Section V-A. The figures closely follow the published plots. The only substantive numerical difference found is in the 64-symbol example [discussed below](#64-symbol-example).
 
