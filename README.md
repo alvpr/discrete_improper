@@ -82,4 +82,4 @@ A check follows from the chain rule. With identical Gaussian channel laws, we ca
 
 In (a), the first conditional rate is the QAM reference. The second is the interference-free PAM rate of user 2, which is also its rate in (c) by orthogonality. Integrating gives **L₂,G(a) − L₁,G(a) = L₂,G(c)**.
 
-The paper gives 113.7 − 22.5 = 91.2 versus 89.9. Here the comparison is 90.26 versus 90.21 using the displayed values. Independent numerical integration of the two scalar PAM channels gives approximately (41.99, 90.25) for (c). The precise cause of the published difference is unknown. The ordering by loss remains unchanged for both users.
+The paper gives 113.7 − 22.5 = 91.2 versus 89.9. Here the comparison is 90.26 versus 90.21 using the displayed values. Independent numerical integration of the two scalar PAM channels gives approximately (41.99, 90.25) for (c). The precise cause of the published difference is unknown, although it is probably due to not enough realizations during Monte Carlo runs for that specific case. The ordering by loss remains unchanged for both users.
